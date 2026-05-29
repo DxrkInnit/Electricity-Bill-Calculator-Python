@@ -1,0 +1,12 @@
+January,500,50
+February,450,60
+March,600,80
+April,700,100
+May,800,120
+June,900,150
+July,1000,180
+August,950,160
+September,850,140
+October,750,100
+November,650,90
+December,550,70
